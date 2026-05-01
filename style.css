@@ -350,7 +350,7 @@ body {
 
 @media (max-width: 768px) {
 
-  .pixelgrade,
+  .pixelgrade
   .business {
     flex-direction: column;
     text-align: center;
@@ -670,8 +670,8 @@ body {
 }
 
 .cta h1 {
-  font-size: 36px;
-  color: #263238;
+  font-size: 64px;
+  color: rgba(38, 50, 56, 1);
   margin-bottom: 20px;
 }
 
